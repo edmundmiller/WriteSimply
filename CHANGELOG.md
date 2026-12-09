@@ -14,6 +14,9 @@
 - `meta.json` declared support for Vale 3.0.0 and later. The rules need
   3.15.1: earlier releases reject the `capitalize` key or garble the
   `SentenceLength` message.
+- The `prek` example in `INTEGRATIONS.md` claimed to fail on suggestions, but
+  it passed and printed nothing. It now prints findings and explains how to
+  block commits.
 
 ## 1.0.0 - 2026-08-26
 

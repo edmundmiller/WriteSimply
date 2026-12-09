@@ -15,16 +15,25 @@ repos:
   - repo: https://github.com/vale-cli/vale
     rev: v3.30.0
     hooks:
-      - id: vale
-        name: vale sync
-        pass_filenames: false
-        args: [sync]
+      - id: vale-sync
       - id: vale
         args: [--output=line, --minAlertLevel=suggestion]
+        verbose: true
 ```
 
 The first hook installs the WriteSimply release pinned in `.vale.ini`. The
-second checks staged files and fails on WriteSimply's suggestion-level alerts.
+second checks staged files and prints WriteSimply's findings. It does not
+block the commit: Vale exits with an error only for error-level alerts, and
+WriteSimply's alerts are suggestions. Without `verbose: true`, `prek` hides
+the output of a passing hook, so the findings would never appear.
+
+To block commits on a rule, raise its level after `BasedOnStyles` in
+`.vale.ini`:
+
+```ini
+WriteSimply.Filler = error
+```
+
 Install the Git hook, then check the whole repository once:
 
 ```bash
