@@ -48,6 +48,7 @@ After the release prerequisite passes, fork
     "description": "Flags wordy substitutions, empty framing, and long sentences.",
     "homepage": "https://github.com/edmundmiller/WriteSimply",
     "url": "https://github.com/edmundmiller/WriteSimply/releases/latest/download/WriteSimply.zip",
+    "logo": "https://github.com/edmundmiller.png",
     "tags": [
         "style"
     ]
