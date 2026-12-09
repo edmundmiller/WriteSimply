@@ -1,7 +1,7 @@
 # WriteSimply
 
 WriteSimply is a small [Vale](https://vale.sh/) style for direct prose. It
-flags wordy substitutions, empty framing, and sentences longer than 30 words.
+flags wordy substitutions, empty framing, and sentences longer than 35 words.
 The test suite checks Markdown and MDX with the Vale release pinned in
 `.vale-version`.
 
@@ -221,7 +221,6 @@ Vale Package Explorer catalog pull request.
 ## Provenance and license
 
 [`PROVENANCE.md`](PROVENANCE.md) records the supplied archive checksum, source
-commit, original path, and the one reviewed correction to the canonical
-rules.
+commit, original path, and the reviewed differences from the canonical rules.
 
 WriteSimply is available under the [MIT License](LICENSE).

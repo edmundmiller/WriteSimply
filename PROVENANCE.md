@@ -10,12 +10,12 @@ WriteSimply comes from the `WriteSimply` Vale package in the user-supplied
 - Extracted on: 2026-08-24
 
 The package originally contained `PlainWords.yml`, `Filler.yml`, and
-`SentenceLength.yml`. The Git history adds each source rule separately so
-that reviews can trace any corrections and tests back to the archive.
+`SentenceLength.yml`. The first commit in this repository adds all three, and
+later commits record each change to them.
 
 ## Reviewed differences
 
-All source phrases, matching behavior, and alert levels are preserved. The
+All source phrases and alert levels are preserved. Two things differ. The
 sentence-length threshold is 35 words instead of the source package's 30 to
 reduce low-signal findings from sentences just over the original limit. One
 replacement was corrected: `a majority of` suggested `most` in the archive,
