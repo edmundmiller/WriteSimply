@@ -22,7 +22,6 @@ def run(*args: str, cwd: Path | None = None) -> subprocess.CompletedProcess[str]
         check=True,
         text=True,
         stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
     )
 
 
@@ -34,7 +33,16 @@ def main() -> None:
             f"expected Vale {expected_version}, got {actual_version!r}"
         )
 
+    hook_revision = f"rev: v{expected_version}\n"
+    if hook_revision not in (ROOT / "INTEGRATIONS.md").read_text():
+        raise AssertionError(f"INTEGRATIONS.md does not pin {hook_revision.strip()!r}")
+
     expected = json.loads((ROOT / "tests/cases.json").read_text())
+    fixture_names = {path.name for path in (ROOT / "tests/fixtures").iterdir()}
+    if fixture_names != set(expected):
+        raise AssertionError(
+            f"fixtures and cases.json differ: {sorted(fixture_names ^ set(expected))}"
+        )
     with tempfile.TemporaryDirectory(prefix="write-simply-") as temporary:
         temp = Path(temporary)
         package = temp / "WriteSimply.zip"
@@ -63,7 +71,7 @@ def main() -> None:
             "BasedOnStyles = WriteSimply\n"
         )
 
-        run(VALE, "sync", cwd=consumer)
+        run(VALE, "--no-global", "sync", cwd=consumer)
         installed = consumer / "styles/WriteSimply"
         if not installed.is_dir():
             raise AssertionError("vale sync did not install WriteSimply")
@@ -73,6 +81,7 @@ def main() -> None:
 
         result = run(
             VALE,
+            "--no-global",
             "--output=JSON",
             *[str(fixtures / name) for name in expected],
             cwd=consumer,
@@ -106,6 +115,7 @@ def main() -> None:
 
         docs_result = run(
             VALE,
+            "--no-global",
             "--output=JSON",
             *[str(documentation / source.name) for source in documentation_files],
             cwd=consumer,
