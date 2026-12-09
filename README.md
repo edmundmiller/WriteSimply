@@ -71,7 +71,7 @@ Add a release URL to the consumer repository's `.vale.ini`:
 ```ini
 StylesPath = .vale/styles
 MinAlertLevel = suggestion
-Packages = https://github.com/edmundmiller/WriteSimply/releases/download/v1.1.0/WriteSimply.zip
+Packages = https://github.com/edmundmiller/WriteSimply/releases/download/v1.2.0/WriteSimply.zip
 
 IgnoredScopes = code, tt, img, url, a
 SkippedScopes = script, style, pre, figure, code
