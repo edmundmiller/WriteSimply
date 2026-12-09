@@ -7,6 +7,12 @@
 - Raised the `SentenceLength` threshold from 30 to 35 words to focus findings
   on sentences more likely to need editorial revision.
 
+### Fixed
+
+- `meta.json` declared support for Vale 3.0.0 and later. The rules need
+  3.15.1: earlier releases reject the `capitalize` key or garble the
+  `SentenceLength` message.
+
 ## 1.0.0 - 2026-08-26
 
 ### Added

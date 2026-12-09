@@ -90,6 +90,11 @@ Commit `.vale.ini`, but ignore the generated `.vale/styles/` directory. Use
 the tagged release URL rather than a `latest` URL so rule updates cannot
 change consumer results unexpectedly.
 
+WriteSimply needs Vale 3.15.1 or later. Earlier releases reject the
+`capitalize` key or garble the `SentenceLength` message. Use Vale 3.24.0 or
+later for MDX. Most earlier releases require `mdx2vast`, skip prose inside
+components, or lint MDX code and attributes as prose.
+
 See the [integrations guide](INTEGRATIONS.md) to run WriteSimply before commits
 with `prek`, show findings in editors through Vale LSP, or check AI-assisted
 changes through Vale MCP.
