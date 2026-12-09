@@ -23,7 +23,7 @@ case "$(uname -m)" in
   *) echo "Unsupported architecture: $(uname -m)" >&2; exit 1 ;;
 esac
 
-if [[ ! -x "$vale" ]] || [[ "$($vale --version)" != "vale version $version" ]]; then
+if [[ ! -x "$vale" ]] || [[ "$("$vale" --version)" != "vale version $version" ]]; then
   echo "Installing Vale $version"
   temporary="$(mktemp -d)"
   trap 'rm -rf "$temporary"' EXIT
