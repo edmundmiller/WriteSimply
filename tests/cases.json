@@ -44,7 +44,15 @@
     ["WriteSimply.PlainWords", "has the ability to", "can"],
     ["WriteSimply.PlainWords", "is able to", "can"],
     ["WriteSimply.PlainWords", "A large number of", "Many"],
-    ["WriteSimply.PlainWords", "A majority of", "Most of"]
+    ["WriteSimply.PlainWords", "A majority of", "Most of"],
+    ["WriteSimply.PlainWords", "utilizes", "uses"],
+    ["WriteSimply.PlainWords", "utilizing", "using"],
+    ["WriteSimply.PlainWords", "have the ability to", "can"],
+    ["WriteSimply.PlainWords", "had the ability to", "could"],
+    ["WriteSimply.PlainWords", "are able to", "can"],
+    ["WriteSimply.PlainWords", "am able to", "can"],
+    ["WriteSimply.PlainWords", "was able to", "could"],
+    ["WriteSimply.PlainWords", "were able to", "could"]
   ],
   "redundancy-negative.md": [],
   "redundancy-positive.md": [

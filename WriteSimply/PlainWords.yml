@@ -7,6 +7,8 @@ action:
   name: replace
 swap:
   utilize: use
+  utilizes: uses
+  utilizing: using
   utilization: use
   prior to: before
   subsequent to: after
@@ -17,6 +19,12 @@ swap:
   with the exception of: except
   at this point in time: now
   has the ability to: can
+  have the ability to: can
+  had the ability to: could
   is able to: can
+  are able to: can
+  am able to: can
+  was able to: could
+  were able to: could
   a large number of: many
   a majority of: most of

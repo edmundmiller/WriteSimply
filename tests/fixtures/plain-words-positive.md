@@ -27,3 +27,19 @@ The service is able to recover.
 A large number of reads mapped.
 
 A majority of the samples passed.
+
+The service utilizes cached results.
+
+The pipeline is utilizing all cores.
+
+The workflows have the ability to resume.
+
+The workflow had the ability to resume.
+
+The services are able to recover.
+
+I am able to reproduce the result.
+
+The service was able to recover.
+
+The services were able to recover.

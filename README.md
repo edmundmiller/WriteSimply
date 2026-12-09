@@ -25,7 +25,7 @@ guessing at the writer's purpose.
 ### Candidate review
 
 - **Ordinary words: already covered.** `PlainWords` gives exact replacements
-  for 14 bureaucratic forms. A broad “fancy words” list would duplicate that
+  for 22 bureaucratic forms. A broad “fancy words” list would duplicate that
   purpose while flagging precise domain terms. Benefit: lower reading effort.
   Limitation: simple and precise are contextual. False-positive risk becomes
   high beyond the reviewed phrase list, so no broad vocabulary rule was added.
@@ -115,10 +115,14 @@ BasedOnStyles = WriteSimply
 
 ## Rules
 
-- `WriteSimply.PlainWords` suggests shorter replacements for 14 bureaucratic
-  words and phrases. This includes `utilization`, which can be a precise term
-  in scientific or systems writing; keep it when the technical meaning is
-  intentional.
+- `WriteSimply.PlainWords` suggests shorter replacements for 22 bureaucratic
+  words and phrases, including the inflections of `is able to` and
+  `has the ability to`. This includes `utilization`, which can be a precise
+  term in scientific or systems writing; keep it when the technical meaning
+  is intentional. The rule matches `utilizes` and `utilizing` but not
+  `utilized`, which often modifies a noun, as in `utilized capacity`. It
+  replaces `was able to` with `could`; keep the original when the sentence
+  reports that something succeeded.
 - `WriteSimply.Filler` flags five empty lead-ins, including `it is worth
   noting that` and `needless to say`.
 - `WriteSimply.SentenceLength` suggests splitting sentences with more than

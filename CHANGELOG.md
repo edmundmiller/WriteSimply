@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- `WriteSimply.PlainWords` matches eight more inflections: `utilizes`,
+  `utilizing`, `are able to`, `am able to`, `was able to`, `were able to`,
+  `have the ability to`, and `had the ability to`. These can add alerts to
+  prose that was clean under 1.0.1.
+
 ## 1.0.1 - 2026-12-08
 
 ### Changed
