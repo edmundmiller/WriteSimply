@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- `WriteSimply.PlainWords` matches `utilized`. This can add alerts to prose
+  that was clean under 1.1.0, including where the word modifies a noun, as
+  in `utilized capacity`.
+
 ## 1.1.0 - 2026-12-08
 
 ### Added

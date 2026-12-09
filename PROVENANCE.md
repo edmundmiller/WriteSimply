@@ -16,7 +16,7 @@ later commits record each change to them.
 ## Reviewed differences
 
 All source phrases and alert levels are preserved. Three things differ.
-`PlainWords` matches eight inflections the source omitted, such as `utilizes`
+`PlainWords` matches nine inflections the source omitted, such as `utilizes`
 and `was able to`. The
 sentence-length threshold is 35 words instead of the source package's 30 to
 reduce low-signal findings from sentences just over the original limit. One

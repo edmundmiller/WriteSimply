@@ -30,6 +30,10 @@ A majority of the samples passed.
 
 The service utilizes cached results.
 
+The team utilized the control data.
+
+The cluster reports its utilized capacity.
+
 The pipeline is utilizing all cores.
 
 The workflows have the ability to resume.

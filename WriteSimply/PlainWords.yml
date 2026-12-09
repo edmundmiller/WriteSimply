@@ -8,6 +8,7 @@ action:
 swap:
   utilize: use
   utilizes: uses
+  utilized: used
   utilizing: using
   utilization: use
   prior to: before
