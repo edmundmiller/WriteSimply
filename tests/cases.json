@@ -23,6 +23,12 @@
     ["WriteSimply.Filler", "Needless to say", null],
     ["WriteSimply.Filler", "As a matter of fact", null]
   ],
+  "mdx-positive.mdx": [
+    ["WriteSimply.PlainWords", "Utilize", "Use"],
+    ["WriteSimply.DirectVerbs", "made use of", "used"],
+    ["WriteSimply.Filler", "It is worth noting that", null],
+    ["WriteSimply.Redundancy", "unexpected surprise", "surprise"]
+  ],
   "plain-words-negative.md": [],
   "plain-words-positive.md": [
     ["WriteSimply.PlainWords", "Utilize", "Use"],

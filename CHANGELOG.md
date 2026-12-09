@@ -6,6 +6,8 @@
 
 - Raised the `SentenceLength` threshold from 30 to 35 words to focus findings
   on sentences more likely to need editorial revision.
+- Tested against Vale 3.30.0 instead of 3.18.0, which skipped prose inside
+  MDX components.
 
 ### Fixed
 

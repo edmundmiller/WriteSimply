@@ -13,7 +13,7 @@ works without the legacy `pre-commit` executable. Add
 ```yaml
 repos:
   - repo: https://github.com/vale-cli/vale
-    rev: v3.18.0
+    rev: v3.30.0
     hooks:
       - id: vale
         name: vale sync

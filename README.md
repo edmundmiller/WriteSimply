@@ -2,7 +2,8 @@
 
 WriteSimply is a small [Vale](https://vale.sh/) style for direct prose. It
 flags wordy substitutions, empty framing, and sentences longer than 30 words.
-The package is tested with Vale 3.18.0 against Markdown and MDX.
+The test suite checks Markdown and MDX with the Vale release pinned in
+`.vale-version`.
 
 ## Inspiration and limits
 
