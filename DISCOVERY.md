@@ -26,9 +26,8 @@ This is the entry in `library.json`:
 }
 ```
 
-Changing the entry needs another pull request to that repository. Consumers
-that need reproducible results should still use the versioned release URL
-shown in `README.md`.
+Changing the entry needs another pull request to that repository. `README.md`
+shows both ways to install: by name, or by release URL.
 
 ## Keep the catalog entry working
 
@@ -49,8 +48,7 @@ URL valid:
    ```
 
 Consumers that install by name get a new release the next time they run
-`vale sync`. Choose versions from the release policy in `README.md`, because a
-minor release can add alerts for them without any change on their side.
+`vale sync`, so choose versions from the release policy in `README.md`.
 
 ## GitHub discovery
 

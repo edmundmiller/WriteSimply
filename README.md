@@ -88,7 +88,7 @@ The rest of the configuration is the same for both:
 ```ini
 StylesPath = .vale/styles
 MinAlertLevel = suggestion
-Packages = WriteSimply
+Packages = https://github.com/edmundmiller/WriteSimply/releases/download/v1.2.0/WriteSimply.zip
 
 IgnoredScopes = code, tt, img, url, a
 SkippedScopes = script, style, pre, figure, code
