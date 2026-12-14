@@ -64,14 +64,31 @@ includes reviewing idioms for international readers, cutting throat-clearing
 openings, preferring concrete subjects, and testing whether every paragraph
 advances the idea.
 
-## Install a pinned release
+## Install
 
-Add a release URL to the consumer repository's `.vale.ini`:
+Name the package in the consumer repository's `.vale.ini`. `Packages` takes
+either of two values. The package name installs the latest release from
+Vale's [package catalog](https://vale.sh/explorer):
+
+```ini
+Packages = WriteSimply
+```
+
+A release URL installs that one release:
+
+```ini
+Packages = https://github.com/edmundmiller/WriteSimply/releases/download/v1.2.0/WriteSimply.zip
+```
+
+By name, `vale sync` installs the newest release each time it runs. By URL,
+the rules stay the same until you change the URL.
+
+The rest of the configuration is the same for both:
 
 ```ini
 StylesPath = .vale/styles
 MinAlertLevel = suggestion
-Packages = https://github.com/edmundmiller/WriteSimply/releases/download/v1.2.0/WriteSimply.zip
+Packages = WriteSimply
 
 IgnoredScopes = code, tt, img, url, a
 SkippedScopes = script, style, pre, figure, code
@@ -87,9 +104,7 @@ vale sync
 vale README.md docs/
 ```
 
-Commit `.vale.ini`, but ignore the generated `.vale/styles/` directory. Use
-the tagged release URL rather than a `latest` URL so rule updates cannot
-change consumer results unexpectedly.
+Commit `.vale.ini`, but ignore the generated `.vale/styles/` directory.
 
 WriteSimply needs Vale 3.15.1 or later. Earlier releases reject the
 `capitalize` key or garble the `SentenceLength` message. Use Vale 3.24.0 or
@@ -198,7 +213,7 @@ setup, archive-install, and fixture flow on every pull request and push to
 
 ## Version and release
 
-Use semantic versions and keep consumers pinned:
+Use semantic versions:
 
 - Major: remove or rename rules, or change established rule meaning.
 - Minor: add rules or matches that can produce new alerts.
@@ -215,12 +230,13 @@ sha256sum dist/WriteSimply.zip
 ```
 
 Create an annotated tag such as `v1.0.0`, push it only with approval, and
-publish `dist/WriteSimply.zip` as the release asset. Consumers can then replace
-the example URL with that exact tag. A version bump means changing the pinned
-URL and running `vale sync` again.
+publish `dist/WriteSimply.zip` as the release asset. Consumers who install by
+URL move to the new release by changing the URL to that tag and running
+`vale sync` again. Consumers who install by name only run `vale sync`.
 
-Follow [`DISCOVERY.md`](DISCOVERY.md) to add the GitHub topic and prepare the
-Vale Package Explorer catalog pull request.
+[`DISCOVERY.md`](DISCOVERY.md) records the Vale Package Explorer catalog entry,
+what each release must do to keep it working, and the GitHub description and
+topic that are still to add.
 
 ## Provenance and license
 

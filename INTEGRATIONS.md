@@ -1,6 +1,6 @@
 # Integrations
 
-Start with the pinned-release setup in [`README.md`](README.md). The same
+Start with the install setup in [`README.md`](README.md). The same
 `.vale.ini` then works in Git hooks, editors, and AI-assisted rule development.
 
 ## Run Vale before commits with `prek`
@@ -21,7 +21,7 @@ repos:
         verbose: true
 ```
 
-The first hook installs the WriteSimply release pinned in `.vale.ini`. The
+The first hook installs the WriteSimply package named in `.vale.ini`. The
 second checks staged files and prints WriteSimply's findings. It does not
 block the commit: Vale exits with an error only for error-level alerts, and
 WriteSimply's alerts are suggestions. Without `verbose: true`, `prek` hides
@@ -61,7 +61,7 @@ options:
 }
 ```
 
-This setup uses `vale` from `PATH`, syncs the pinned WriteSimply package when
+This setup uses `vale` from `PATH`, syncs the WriteSimply package when
 the server starts, and lets Vale find the nearest `.vale.ini`. Set
 `valeBinaryPath` only when the editor cannot see the intended Vale binary.
 The server reports findings while you type and offers quick fixes for
